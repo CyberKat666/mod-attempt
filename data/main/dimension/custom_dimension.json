@@ -1,12 +1,13 @@
+
 {
-  "type": "trial:custom_dimension_type",
+  "type": "main:custom_dimension_type",
   "generator": {
-    "settings": "trial:custom_dimension_settings",
+    "settings": "main:custom_dimension_settings",
     "type": "minecraft:noise",
     "biome_source": {
       "biomes": [
         {
-          "biome": "trial:custom_biome_1",
+          "biome": "main:custom_biome_1",
           "parameters": {
             "continentalness": [
               -0.19,
@@ -33,7 +34,7 @@
           }
         },
         {
-          "biome": "trial:custom_biome_2",
+          "biome": "main:custom_biome_2",
           "parameters": {
             "continentalness": [
               0.03,

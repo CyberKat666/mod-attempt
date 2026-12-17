@@ -1,0 +1,20 @@
+continentalness = how close to the sea it is -1.2 -1.05 is mushroom islands and sit deep in water
+weirdness = how crazy elevation gets
+errosion = how frequently 1 block deep holes appear showing underlayer
+offset = shift in blocks to make everything seem natural
+
+skybox = shages sky box end, overworld or none (nether)
+
+carvers = cave generation  minecraft:cave, minecraft:cave_extra_underground or minecraft:canyon
+
+ore_XXXX = pockets of that block that form underground like pockets of dirt or tuff
+
+creature spawning =
+{
+    "type": "minecraft:XXXX",
+    "maxCount": X,
+    "minCount": X,
+    "weight": x  = how likly they are to spawn compared to other creatures in same biome
+}
+
+features = the order blocks are spawned
