@@ -18,3 +18,5 @@ creature spawning =
 }
 
 features = the order blocks are spawned
+
+test
